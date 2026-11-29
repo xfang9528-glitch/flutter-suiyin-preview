@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- CURRENT_BUILD:2026112701 -->
-<!-- PREVIEW_GENERATED_AT:2026-11-28T15:11:54.940391Z -->
+<!-- PREVIEW_GENERATED_AT:2026-11-29T02:39:11.541952Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -83,7 +83,7 @@ a:hover { text-decoration: underline; }
 <label>查看历史预览：</label>
 <select id="version-switcher-select" onchange="var v=this.value; if(v) location.href = v; else location.href = './';" autocomplete="off">
 <!-- VERSION_SWITCHER_OPTIONS_START -->
-<option value="">📦 2026112801 发版预览</option>
+<option value="">📦 2026112901 发版预览</option>
 <option value="2026112701.html">🗂 2026112701</option>
 <option value="2026112601.html">🗂 2026112601</option>
 <option value="2026112501.html">🗂 2026112501</option>
@@ -318,10 +318,10 @@ a:hover { text-decoration: underline; }
 <!-- VERSION_SWITCHER_OPTIONS_END -->
 </select>
 </div>
-<h1>📦 2026112801 发版预览</h1>
+<h1>📦 2026112901 发版预览</h1>
 <div class="meta">
-当前版本：<code>2026112701</code>（发版时间：<span class="bump-time">11/27 16:52</span>），下一版（预览）：<code>2026112801</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-11-28T15:11:54.940391Z">2026-11-28 23:11:54</time> · 内容重新生成时更新，发布不会改写
+当前版本：<code>2026112701</code>（发版时间：<span class="bump-time">11/27 16:52</span>），下一版（预览）：<code>2026112901</code><br>
+生成时间：<time id="preview-generated-at" datetime="2026-11-29T02:39:11.541952Z">2026-11-29 10:39:11</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -351,11 +351,11 @@ a:hover { text-decoration: underline; }
 <h2>📣 本版用户感知更新</h2>
 <h3>✨ 体验优化</h3>
 <ul>
-  <li>朋友圈图片、历史聊天缩略图和预览中的图片被云端存档后，会在原位显示「已存档」；视频存档提示也统一为「已存档」 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10412">#10412</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/6718">#6718</a>)</li>
-  <li>调大全局字号后，设置弹窗左侧的「账号与存储」等菜单可完整显示，避免文字被截断 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10312">#10312</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10297">#10297</a>)</li>
+  <li>朋友圈图片、历史聊天缩略图和预览中的图片被云端存档后，会在原位显示「已存档」；视频存档提示也统一为「已存档」 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10412">#10412</a> (<a href="https://github.com/PetWebOrg/suiyin-go/issues/6718">#6718</a>)</li>
 </ul>
 <h3>🐞 问题修复</h3>
 <ul>
+  <li>退出登录时不再因通讯录筛选状态相互依赖而中断 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10422">#10422</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10374">#10374</a>)</li>
   <li>从聊天列表或通讯录打开未回超时、套电等通知时，不再误显示客户资料栏及其读取失败提示，通知内容可使用更大空间 — 陈宣宇 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10396">#10396</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10369">#10369</a>)</li>
 </ul>
 
@@ -365,6 +365,7 @@ a:hover { text-decoration: underline; }
 <h2>🆕 新功能</h2>
 <ul>
   
+  
   <li><span class="merged-at">[11/28 04:11]</span>为聊天回焦事件补充四项观测字段和本地取证模式（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10388">#10388</a> <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[11/28 02:51]</span>开工认领只问是否客户群来源并补充 pages 调用点仓规（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10410">#10410</a> <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[11/28 02:01]</span>朋友圈图片存档后在原位显示「已存档」（InvalidObjectState，不重试） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10412">#10412</a> <span class="author">— 张拓</span></li>
@@ -373,8 +374,9 @@ a:hover { text-decoration: underline; }
 
 <h2>🐞 问题修复</h2>
 <ul>
+  <li><span class="merged-at">[11/29 08:02]</span>定向选测纳入运行时复制的 phase3_asset 依赖（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10447">#10447</a> <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[11/28 04:37]</span>集成交付通知右栏隔离与录音卡企业准入 #10369 #10313 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10396">#10396</a> <span class="author">— 王争</span></li>
-  <li>设置导航适配大字号（调大后可看全菜单文字） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10312">#10312</a> <span class="author">— 张拓</span></li>
+  
   <li><span class="merged-at">[11/27 17:44]</span>close #10299 完成第十二批 App 主题入口与移动组件修复 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10377">#10377</a> <span class="author">— 王争</span></li>
 </ul>
 

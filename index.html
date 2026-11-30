@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- CURRENT_BUILD:2026112701 -->
-<!-- PREVIEW_GENERATED_AT:2026-11-29T15:04:45.692103Z -->
+<!-- PREVIEW_GENERATED_AT:2026-11-30T02:29:10.432126Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -83,7 +83,7 @@ a:hover { text-decoration: underline; }
 <label>查看历史预览：</label>
 <select id="version-switcher-select" onchange="var v=this.value; if(v) location.href = v; else location.href = './';" autocomplete="off">
 <!-- VERSION_SWITCHER_OPTIONS_START -->
-<option value="">📦 2026112901 发版预览</option>
+<option value="">📦 2026113001 发版预览</option>
 <option value="2026112701.html">🗂 2026112701</option>
 <option value="2026112601.html">🗂 2026112601</option>
 <option value="2026112501.html">🗂 2026112501</option>
@@ -318,10 +318,10 @@ a:hover { text-decoration: underline; }
 <!-- VERSION_SWITCHER_OPTIONS_END -->
 </select>
 </div>
-<h1>📦 2026112901 发版预览</h1>
+<h1>📦 2026113001 发版预览</h1>
 <div class="meta">
-当前版本：<code>2026112701</code>（发版时间：<span class="bump-time">11/27 16:52</span>），下一版（预览）：<code>2026112901</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-11-29T15:04:45.692103Z">2026-11-29 23:04:45</time> · 内容重新生成时更新，发布不会改写
+当前版本：<code>2026112701</code>（发版时间：<span class="bump-time">11/27 16:52</span>），下一版（预览）：<code>2026113001</code><br>
+生成时间：<time id="preview-generated-at" datetime="2026-11-30T02:29:10.432126Z">2026-11-30 10:29:10</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -351,18 +351,21 @@ a:hover { text-decoration: underline; }
 <h2>📣 本版用户感知更新</h2>
 <h3>✨ 体验优化</h3>
 <ul>
-  <li>朋友圈图片、历史聊天缩略图和预览中的图片被云端存档后，会在原位显示「已存档」；视频存档提示也统一为「已存档」 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10412">#10412</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/6718">#6718</a>)</li>
+  <li>朋友圈图片、历史聊天缩略图和预览中的图片被云端存档后，会在原位显示「已存档」；视频存档提示也统一为「已存档」 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10412">#10412</a> (<a href="https://github.com/PetWebOrg/suiyin-go/issues/6718">#6718</a>)</li>
 </ul>
 <h3>🐞 问题修复</h3>
 <ul>
+  <li>退出登录时不再因通讯录筛选状态相互依赖而中断 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10422">#10422</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10374">#10374</a>)</li>
   <li>从聊天列表或通讯录打开未回超时、套电等通知时，不再误显示客户资料栏及其读取失败提示，通知内容可使用更大空间 — 陈宣宇 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10396">#10396</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10369">#10369</a>)</li>
 </ul>
 
 <hr class="ref-divider">
 <h2 class="ref-heading">📋 本期所有 PR（含作者）— 对照找漏用</h2>
-<div class="ref-hint">11/27 16:52 上次发版后，合入 main 的全部 <strong>13</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
+<div class="ref-hint">11/27 16:52 上次发版后，合入 main 的全部 <strong>15</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
 <h2>🆕 新功能</h2>
 <ul>
+  
+  
   
   <li><span class="merged-at">[11/28 04:11]</span>为聊天回焦事件补充四项观测字段和本地取证模式（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10388">#10388</a> <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[11/28 02:51]</span>开工认领只问是否客户群来源并补充 pages 调用点仓规（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10410">#10410</a> <span class="author">— 张拓</span></li>
@@ -372,6 +375,7 @@ a:hover { text-decoration: underline; }
 
 <h2>🐞 问题修复</h2>
 <ul>
+  <li><span class="merged-at">[11/30 08:11]</span>回访日报与详情路由 extra 缺失时不再强转崩溃（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10451">#10451</a> <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[11/29 08:02]</span>定向选测纳入运行时复制的 phase3_asset 依赖（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10447">#10447</a> <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[11/28 04:37]</span>集成交付通知右栏隔离与录音卡企业准入 #10369 #10313 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10396">#10396</a> <span class="author">— 王争</span></li>
   
@@ -386,6 +390,7 @@ a:hover { text-decoration: underline; }
 <h2>🔧 其他（chore / docs / test / ...）</h2>
 <ul>
   
+  <li><span class="merged-at">[11/28 15:05]</span>main 红：通讯录筛选去掉对 authState 的监听，登出不再循环依赖（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10422">#10422</a> <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[11/28 00:44]</span>docs(android): 冻结 RMX5071 聊天气泡排版基准，归档六组真机对照 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10413">#10413</a> <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[11/27 23:53]</span>test(e2e): 补齐三目标剩余四条既有测试来源 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10404">#10404</a> <span class="author">— shain</span></li>
   <li><span class="merged-at">[11/27 23:34]</span>main 红：话术编辑器改用移动端弹窗后同步 8295 测试与字体清单锚点（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10406">#10406</a> <span class="author">— 张拓</span></li>

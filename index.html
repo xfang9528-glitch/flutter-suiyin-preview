@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- CURRENT_BUILD:2026113001 -->
-<!-- PREVIEW_GENERATED_AT:2026-11-30T15:42:59.569590Z -->
+<!-- PREVIEW_GENERATED_AT:2026-12-01T02:31:09.725317Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -83,7 +83,7 @@ a:hover { text-decoration: underline; }
 <label>查看历史预览：</label>
 <select id="version-switcher-select" onchange="var v=this.value; if(v) location.href = v; else location.href = './';" autocomplete="off">
 <!-- VERSION_SWITCHER_OPTIONS_START -->
-<option value="" selected>📦 2026113002 发版预览</option>
+<option value="" selected>📦 2026120101 发版预览</option>
 <option value="2026113001.html">🗂 2026113001</option>
 <option value="2026112701.html">🗂 2026112701</option>
 <option value="2026112601.html">🗂 2026112601</option>
@@ -319,10 +319,10 @@ a:hover { text-decoration: underline; }
 <!-- VERSION_SWITCHER_OPTIONS_END -->
 </select>
 </div>
-<h1>📦 2026113002 发版预览</h1>
+<h1>📦 2026120101 发版预览</h1>
 <div class="meta">
-当前版本：<code>2026113001</code>（发版时间：<span class="bump-time">11/30 17:05</span>），下一版（预览）：<code>2026113002</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-11-30T15:42:59.569590Z">2026-11-30 23:42:59</time> · 内容重新生成时更新，发布不会改写
+当前版本：<code>2026113001</code>（发版时间：<span class="bump-time">11/30 17:05</span>），下一版（预览）：<code>2026120101</code><br>
+生成时间：<time id="preview-generated-at" datetime="2026-12-01T02:31:09.725317Z">2026-12-01 10:31:09</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -355,18 +355,25 @@ a:hover { text-decoration: underline; }
   <li>点击群聊的「有人@我」提醒时，可定位到对应的原消息 — 王梓先 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10496">#10496</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10458">#10458</a>)</li>
   <li>在图片宫格中加载更多时，宫格保持打开，继续查看图片更方便 — 王梓先 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10496">#10496</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10468">#10468</a>)</li>
 </ul>
+<h3>🐞 问题修复</h3>
+<ul>
+  <li>群详情加载失败时显示可读的中文原因和「重试」，不再显示整段英文报错 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10487">#10487</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10475">#10475</a>)</li>
+</ul>
 
 <hr class="ref-divider">
 <h2 class="ref-heading">📋 本期所有 PR（含作者）— 对照找漏用</h2>
-<div class="ref-hint">11/30 17:05 上次发版后，合入 main 的全部 <strong>5</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
+<div class="ref-hint">11/30 17:05 上次发版后，合入 main 的全部 <strong>8</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
 <h2>🆕 新功能</h2>
 <ul>
-  <li><span class="merged-at">[11/30 21:48]</span>群聊提醒定位与图片宫格体验 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10496">#10496</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10458">#10458</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10468">#10468</a>) <span class="author">— 王梓先</span></li>
+  <li><span class="merged-at">[12/01 01:36]</span>#10469 App 好友信息只读 CRM 记录 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10506">#10506</a> <span class="author">— 王争</span></li>
+  
+  <li><span class="merged-at">[11/30 21:48]</span>汇总交付群聊提醒定位、媒体分页与自身转发（聊天用户可定位提醒原消息、连续浏览媒体并转发给自己） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10496">#10496</a> <span class="author">— shain</span></li>
   <li><span class="merged-at">[11/30 18:35]</span>close #10459 APP 聊天引用定位原消息 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10484">#10484</a> <span class="author">— 王争</span></li>
 </ul>
 
 <h2>🐞 问题修复</h2>
 <ul>
+  <li><span class="merged-at">[11/30 23:57]</span>群详情加载失败显示中文原因并正确处理取消 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10487">#10487</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10475">#10475</a>) <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[11/30 17:10]</span>收尾朋友圈选图诊断、Android 通知减负与 Windows 退出对账 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10490">#10490</a> <span class="author">— 王争</span></li>
 </ul>
 
@@ -377,6 +384,7 @@ a:hover { text-decoration: underline; }
 
 <h2>🔧 其他（chore / docs / test / ...）</h2>
 <ul>
+  <li><span class="merged-at">[12/01 09:45]</span>APP 主题、录音好友弹层和聊天历史联合交付 (#10308 #10293 #8734) <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10488">#10488</a> <span class="author">— 王争</span></li>
   <li><span class="merged-at">[11/30 19:32]</span>main 红：补登记 8829 路由盘点表的三条设置路由 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10499">#10499</a> <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[11/30 18:03]</span>test(revisits/pc): 补齐回访日程刷新竞态与最小窗口验收（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10491">#10491</a> <span class="author">— 张拓</span></li>
 </ul>

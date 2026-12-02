@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- CURRENT_BUILD:2026120101 -->
-<!-- PREVIEW_GENERATED_AT:2026-12-01T23:43:57.850183Z -->
+<!-- PREVIEW_GENERATED_AT:2026-12-02T05:46:23.877960Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -323,7 +323,7 @@ a:hover { text-decoration: underline; }
 <h1>📦 2026120201 发版预览</h1>
 <div class="meta">
 当前版本：<code>2026120101</code>（发版时间：<span class="bump-time">12/01 16:09</span>），下一版（预览）：<code>2026120201</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-12-01T23:43:57.850183Z">2026-12-02 07:43:57</time> · 内容重新生成时更新，发布不会改写
+生成时间：<time id="preview-generated-at" datetime="2026-12-02T05:46:23.877960Z">2026-12-02 13:46:23</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -351,14 +351,20 @@ a:hover { text-decoration: underline; }
 </script>
 
 <h2>📣 本版用户感知更新</h2>
+<h3>✨ 体验优化</h3>
+<ul>
+  <li>启动后会在后台准备图片文字识别，准备完成后首次点击「提取文字」等待更短 — 梁晨 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10615">#10615</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10609">#10609</a>)</li>
+</ul>
 <h3>🐞 问题修复</h3>
 <ul>
-  <li>修复网络重连后人设在线状态未及时更新、通讯录旁观会话漏看断线期间消息的问题 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10599">#10599</a> (<a href="https://github.com/PetWebOrg/suiyin-go/issues/6968">#6968</a>)</li>
+  <li>Windows 聊天图片无法提取文字、误提示升级系统的问题已修复；识别组件加载失败时可在图片预览中重试 — 梁晨 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10615">#10615</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10571">#10571</a>)</li>
+  <li>上传素材库视频时，原片或压缩后不超过 9.30 MB 即可入库；超过上限时会重新压缩，减少略超 9 MB 就上传失败的情况 — 梁晨 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10615">#10615</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10560">#10560</a>)</li>
+  <li>连接中断后重新连上时，会自动更新工作号在线状态，并补拉通讯录旁观会话中断线期间的消息 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10599">#10599</a> (<a href="https://github.com/PetWebOrg/suiyin-go/issues/6968">#6968</a>)</li>
 </ul>
 
 <hr class="ref-divider">
 <h2 class="ref-heading">📋 本期所有 PR（含作者）— 对照找漏用</h2>
-<div class="ref-hint">12/01 16:09 上次发版后，合入 main 的全部 <strong>5</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
+<div class="ref-hint">12/01 16:09 上次发版后，合入 main 的全部 <strong>11</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
 <h2>🆕 新功能</h2>
 <ul>
   <li><span class="merged-at">[12/01 21:47]</span>整合五项业务结果与快捷键统计（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10336">#10336</a> <span class="author">— shain</span></li>
@@ -367,7 +373,7 @@ a:hover { text-decoration: underline; }
 
 <h2>🐞 问题修复</h2>
 <ul>
-  <li><span class="merged-at">[12/01 23:47]</span>WS 重连后补拉人设在线状态和旁观会话（销售发版后不再漏看状态和消息） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10599">#10599</a> (<a href="https://github.com/PetWebOrg/suiyin-go/issues/6968">#6968</a>) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/01 23:47]</span>WS 重连后补拉人设在线状态和旁观会话（销售发版后不再漏看状态和消息） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10599">#10599</a> <span class="author">— 张拓</span></li>
 </ul>
 
 <h2>✨ 体验优化</h2>
@@ -377,6 +383,15 @@ a:hover { text-decoration: underline; }
 
 <h2>🔧 其他（chore / docs / test / ...）</h2>
 <ul>
+  <li><span class="merged-at">[12/02 13:11]</span>合并 Flutter liangchen1130 至 main <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10615">#10615</a> <span class="author">— 梁晨</span></li>
+  <li><span class="merged-at">[12/02 11:09]</span>修复 macOS 切出及 iOS 停录、撤销通知时的界面卡顿 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10556">#10556</a> <span class="author">— 王争</span></li>
+  <li><span class="merged-at">[12/02 11:04]</span>main 红：补齐只读会话路由测试的重连订阅回执 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10617">#10617</a> <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/02 10:39]</span>test(theme/app): verify medical contact filtering themes #10534 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10589">#10589</a> <span class="author">— 王争</span></li>
+  <li><span class="merged-at">[12/02 10:39]</span>test(theme/app): verify medical friend ownership themes #10535 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10588">#10588</a> <span class="author">— 王争</span></li>
+  
+  
+  
+  <li><span class="merged-at">[12/02 10:39]</span>test(theme/app): 归并五项移动端明暗主题验收 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10614">#10614</a> <span class="author">— 王争</span></li>
   <li><span class="merged-at">[12/01 22:46]</span>main 红：修复 Qualified five 测试的硬编码临时目录 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10601">#10601</a> <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[12/01 18:43]</span>main 红：同步 8829 字体清单中聊天顶栏标题的消费点 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10598">#10598</a> <span class="author">— 张拓</span></li>
 </ul>

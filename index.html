@@ -2,8 +2,8 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<!-- CURRENT_BUILD:2026120301 -->
-<!-- PREVIEW_GENERATED_AT:2026-12-04T06:37:26.847338Z -->
+<!-- CURRENT_BUILD:2026120401 -->
+<!-- PREVIEW_GENERATED_AT:2026-12-04T14:19:14.710096Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -83,7 +83,8 @@ a:hover { text-decoration: underline; }
 <label>查看历史预览：</label>
 <select id="version-switcher-select" onchange="var v=this.value; if(v) location.href = v; else location.href = './';" autocomplete="off">
 <!-- VERSION_SWITCHER_OPTIONS_START -->
-<option value="" selected>📦 2026120401 发版预览</option>
+<option value="" selected>📦 2026120402 发版预览</option>
+<option value="2026120401.html">🗂 2026120401</option>
 <option value="2026120301.html">🗂 2026120301</option>
 <option value="2026120201.html">🗂 2026120201</option>
 <option value="2026120101.html">🗂 2026120101</option>
@@ -322,10 +323,10 @@ a:hover { text-decoration: underline; }
 <!-- VERSION_SWITCHER_OPTIONS_END -->
 </select>
 </div>
-<h1>📦 2026120401 发版预览</h1>
+<h1>📦 2026120402 发版预览</h1>
 <div class="meta">
-当前版本：<code>2026120301</code>（发版时间：<span class="bump-time">12/03 16:57</span>），下一版（预览）：<code>2026120401</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-12-04T06:37:26.847338Z">2026-12-04 14:37:26</time> · 内容重新生成时更新，发布不会改写
+当前版本：<code>2026120401</code>（发版时间：<span class="bump-time">12/04 16:55</span>），下一版（预览）：<code>2026120402</code><br>
+生成时间：<time id="preview-generated-at" datetime="2026-12-04T14:19:14.710096Z">2026-12-04 22:19:14</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -353,29 +354,19 @@ a:hover { text-decoration: underline; }
 </script>
 
 <h2>📣 本版用户感知更新</h2>
-<h3>🐞 问题修复</h3>
-<ul>
-  <li>电脑端发送预约卡遇到上传失败后，点击「重试发送」会沿用首次生成的卡片和已保存的预约，无需重新填写 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10666">#10666</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10502">#10502</a>)</li>
-  <li>重登 iPad 个微账号时，第二个二维码会明确提示用安盾扫码并刷脸，并说明安装包可联系技术支持获取 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10704">#10704</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10680">#10680</a>)</li>
-</ul>
+<div class="notice">本期暂无新的 PC 端用户感知更新。</div>
 
 <hr class="ref-divider">
 <h2 class="ref-heading">📋 本期所有 PR（含作者）— 对照找漏用</h2>
-<div class="ref-hint">12/03 16:57 上次发版后，合入 main 的全部 <strong>10</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
+<div class="ref-hint">12/04 16:55 上次发版后，合入 main 的全部 <strong>1</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
 <h2>🆕 新功能</h2>
 <ul>
-  
-  <li><span class="merged-at">[12/04 02:47]</span>非 release 内存校准触发器与 message_replay 合成注入回放（#10508 PR-2，承接 #10711） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10722">#10722</a> <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/04 02:22]</span>好友归属改派搜索结果显示当前人设号 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10719">#10719</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10642">#10642</a>) <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/04 02:14]</span>Windows 内存采样补地址空间普查与 GPU 读数（#10508 PR-1） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10710">#10710</a> <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/03 17:57]</span>汇总本人八项话术采集准备、配置与测试修正 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10687">#10687</a> <span class="author">— 王梓先、shain</span></li>
+  <li class="empty">无</li>
 </ul>
 
 <h2>🐞 问题修复</h2>
 <ul>
-  <li><span class="merged-at">[12/04 09:58]</span>归并五项移动端模拟器验收 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10664">#10664</a> <span class="author">— 王争</span></li>
-  <li><span class="merged-at">[12/04 03:01]</span>6008 重试复用原预约卡并补齐验收 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10666">#10666</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10502">#10502</a>) <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/03 21:29]</span>#10680 桌面端 iPad 个微重登提示用安盾扫码刷脸 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10704">#10704</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10680">#10680</a>) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/04 22:14]</span>提高底栏未读角标白字对比度 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10775">#10775</a> <span class="author">— 梁晨</span></li>
 </ul>
 
 <h2>✨ 体验优化</h2>
@@ -385,16 +376,14 @@ a:hover { text-decoration: underline; }
 
 <h2>🔧 其他（chore / docs / test / ...）</h2>
 <ul>
-  <li><span class="merged-at">[12/04 05:29]</span>PC 会话复用客户 by-id 响应，打开会话只发 1 个请求 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10455">#10455</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10454">#10454</a>) <span class="author">— 张拓、shain</span></li>
-  <li><span class="merged-at">[12/03 19:54]</span>main 红：flaky repo_script_tests 并行负载下不稳 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10693">#10693</a> <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/03 18:21]</span>main 红：修复 repo_script_tests:ai-hook-tests 并行负载下的夹具竞态与超时 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10694">#10694</a> <span class="author">— 张拓</span></li>
+  <li class="empty">无</li>
 </ul>
 
 
 <hr class="ref-divider">
 
 <div class="foot">
-上一次发版时间：<span class="bump-time">12/03 16:57</span>（基线 commit：<code>PC baseline override 2026120301: fix: close #10620 恢复 PC 群成员只读资料的卡号和微信昵称复制 (#10645)</code>）<br>
+上一次发版时间：<span class="bump-time">12/04 16:55</span>（基线 commit：<code>PC baseline override 2026120401: Merge pull request #10764 from PetWebOrg/codex/owned-six-delivery-20261204</code>）<br>
 PR 归属版本由 <code>pubspec.yaml</code> 的 <code>version:</code> 行 git 历史判定 —— bump commit 的 committedAt 是分割线。<br>
 由 <code>tool/generate_release_preview.dart</code> 自动提取；重新跑脚本后刷新页面即拿最新。<br>
 issue 链接基于 PetWebOrg/flutter-suiyin 仓。

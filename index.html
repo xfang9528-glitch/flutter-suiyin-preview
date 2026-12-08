@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- CURRENT_BUILD:2026120701 -->
-<!-- PREVIEW_GENERATED_AT:2026-12-08T02:26:27.314277Z -->
+<!-- PREVIEW_GENERATED_AT:2026-12-08T08:51:53.481513Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -327,7 +327,7 @@ a:hover { text-decoration: underline; }
 <h1>📦 2026120801 发版预览</h1>
 <div class="meta">
 当前版本：<code>2026120701</code>（发版时间：<span class="bump-time">12/07 15:20</span>），下一版（预览）：<code>2026120801</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-12-08T02:26:27.314277Z">2026-12-08 10:26:27</time> · 内容重新生成时更新，发布不会改写
+生成时间：<time id="preview-generated-at" datetime="2026-12-08T08:51:53.481513Z">2026-12-08 16:51:53</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -359,18 +359,26 @@ a:hover { text-decoration: underline; }
 <ul>
   <li>个微扫码登录时可看到二维码剩余有效时间，过期后可一键重新取码；新号登录会提前说明第二次扫码的操作步骤 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10811">#10811</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10788">#10788</a>)</li>
 </ul>
+<h3>🐞 问题修复</h3>
+<ul>
+  <li>聊天图片预览点击上一张或下一张时不再因页面切换而异常中断，旧预览的点击也不会影响新打开的图片 — 王争 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10984">#10984</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10890">#10890</a>)</li>
+  <li>拖动聊天滚动条后可继续浏览记录；切换会话或关闭窗口后，旧的鼠标松开操作不会干扰当前会话 — 王争 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10984">#10984</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10891">#10891</a>)</li>
+  <li>在独立聊天窗口回复成功后，会同步清除会话未读，避免重启后已处理的未读角标再次出现 — 王争 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10984">#10984</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10884">#10884</a>)</li>
+  <li>分享橱窗小程序卡片后，已送达的卡片能正确显示发送成功，减少误报失败后重复发送 — 王争 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10984">#10984</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10892">#10892</a>)</li>
+</ul>
 
 <hr class="ref-divider">
 <h2 class="ref-heading">📋 本期所有 PR（含作者）— 对照找漏用</h2>
-<div class="ref-hint">12/07 15:20 上次发版后，合入 main 的全部 <strong>3</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
+<div class="ref-hint">12/07 15:20 上次发版后，合入 main 的全部 <strong>6</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
 <h2>🆕 新功能</h2>
 <ul>
+
   <li><span class="merged-at">[12/08 00:34]</span>个微扫码登录二维码倒计时与新号两步说明 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10811">#10811</a> <span class="author">— 张拓</span></li>
 </ul>
 
 <h2>🐞 问题修复</h2>
 <ul>
-  <li class="empty">无</li>
+  <li><span class="merged-at">[12/08 12:56]</span>归并五项聊天修复和定向验证门禁 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10984">#10984</a> <span class="author">— 王争</span></li>
 </ul>
 
 <h2>✨ 体验优化</h2>
@@ -380,6 +388,9 @@ a:hover { text-decoration: underline; }
 
 <h2>🔧 其他（chore / docs / test / ...）</h2>
 <ul>
+  <li><span class="merged-at">[12/08 14:35]</span>docs: close #10748 复现话术与拖拽发图重复入库 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10997">#10997</a> <span class="author">— 王争</span></li>
+  <li><span class="merged-at">[12/08 14:24]</span>交付客户端上报恢复与核心 E2E 配置配对（10 项） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10979">#10979</a> <span class="author">— 王梓先、shain</span></li>
+  <li><span class="merged-at">[12/08 12:48]</span>ci(pr-evidence): 补齐专项 main 漂移路径并仅接受共同基点 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10985">#10985</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10882">#10882</a>) <span class="author">— 张拓</span></li>
 
   <li><span class="merged-at">[12/07 22:07]</span>test(chat/recording): 录音上传用例改信号等待，满载并行首轮不再偶发红（#10727） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10951">#10951</a> <span class="author">— 张拓</span></li>
 </ul>

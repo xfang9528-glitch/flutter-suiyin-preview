@@ -2,8 +2,8 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<!-- CURRENT_BUILD:2026120902 -->
-<!-- PREVIEW_GENERATED_AT:2026-12-10T09:00:14.714244Z -->
+<!-- CURRENT_BUILD:2026121001 -->
+<!-- PREVIEW_GENERATED_AT:2026-12-10T15:10:32.986876Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -83,7 +83,8 @@ a:hover { text-decoration: underline; }
 <label>查看历史预览：</label>
 <select id="version-switcher-select" onchange="var v=this.value; if(v) location.href = v; else location.href = './';" autocomplete="off">
 <!-- VERSION_SWITCHER_OPTIONS_START -->
-<option value="" selected>📦 2026121001 发版预览</option>
+<option value="" selected>📦 2026121002 发版预览</option>
+<option value="2026121001.html">🗂 2026121001</option>
 <option value="2026120902.html">🗂 2026120902</option>
 <option value="2026120901.html">🗂 2026120901</option>
 <option value="2026120801.html">🗂 2026120801</option>
@@ -327,10 +328,10 @@ a:hover { text-decoration: underline; }
 <!-- VERSION_SWITCHER_OPTIONS_END -->
 </select>
 </div>
-<h1>📦 2026121001 发版预览</h1>
+<h1>📦 2026121002 发版预览</h1>
 <div class="meta">
-当前版本：<code>2026120902</code>（发版时间：<span class="bump-time">12/09 13:14</span>），下一版（预览）：<code>2026121001</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-12-10T09:00:14.714244Z">2026-12-10 17:00:14</time> · 内容重新生成时更新，发布不会改写
+当前版本：<code>2026121001</code>（发版时间：<span class="bump-time">12/10 16:48</span>），下一版（预览）：<code>2026121002</code><br>
+生成时间：<time id="preview-generated-at" datetime="2026-12-10T15:10:32.986876Z">2026-12-10 23:10:32</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -358,47 +359,37 @@ a:hover { text-decoration: underline; }
 </script>
 
 <h2>📣 本版用户感知更新</h2>
-<h3>✨ 体验优化</h3>
-<ul>
-  <li>连续切换单聊或群聊时，会更快显示当前会话已有的消息，减少旧会话加载结果带来的卡顿和闪跳。 — 王梓先、shain <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11099">#11099</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11076">#11076</a>)</li>
-  <li>向上翻看聊天记录时，会提前准备更早的一页，接着阅读时减少等待，并保持原来的阅读位置。 — 王梓先、shain <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11099">#11099</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11032">#11032</a>)</li>
-  <li>聊天图片加载时改用小型进度提示，已显示的图片保持原亮度，不再被深色蒙层和“加载中”文字遮挡。 — 王梓先、shain <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11099">#11099</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11031">#11031</a>)</li>
-  <li>表情面板的最近使用、默认表情和收藏分区更清楚，滚动时底部分类栏保持可见，小窗口下也能选到最后一行。 — 王争 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11067">#11067</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10972">#10972</a>)</li>
-  <li>发布朋友圈时，可以把本地图片或视频直接拖入素材区，沿用原有预览、上传和逐项重试流程，确认后再手动发表。 — 王争 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11067">#11067</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10989">#10989</a>)</li>
-</ul>
+<div class="notice">本期暂无新的 PC 端用户感知更新。</div>
 
 <hr class="ref-divider">
 <h2 class="ref-heading">📋 本期所有 PR（含作者）— 对照找漏用</h2>
-<div class="ref-hint">12/09 13:14 上次发版后，合入 main 且通过展示筛选的 <strong>7</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
+<div class="ref-hint">12/10 16:48 上次发版后，合入 main 且通过展示筛选的 <strong>4</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
 <h2>🆕 新功能</h2>
 <ul>
-  <li><span class="merged-at">[12/10 10:59]</span>PC 表情面板与朋友圈素材拖入 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11067">#11067</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10972">#10972</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10989">#10989</a>) <span class="author">— 王争</span></li>
 </ul>
 
 <h2>🐞 问题修复</h2>
 <ul>
-  <li><span class="merged-at">[12/10 10:23]</span>修复手机返回原会话后图片和视频话术发送失败 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10971">#10971</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10818">#10818</a>) <span class="author">— 张拓</span></li>
-
-  <li><span class="merged-at">[12/09 18:35]</span>close #11069 按实际用途修正 iOS 麦克风权限说明 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11080">#11080</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11069">#11069</a>) <span class="author">— 王争</span></li>
+  <li><span class="merged-at">[12/10 22:44]</span>修正 Android 正式构建环境与过期体积限制（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11146">#11146</a> (#11025) <span class="author">— shain</span></li>
+  <li><span class="merged-at">[12/10 19:51]</span>统一 App 配色与表情选项卡 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11145">#11145</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11132">#11132</a>) <span class="author">— 王争</span></li>
 </ul>
 
 <h2>✨ 体验优化</h2>
 <ul>
-  <li><span class="merged-at">[12/10 13:36]</span>改善 PC 会话切换、历史滚动和缩略图加载 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11099">#11099</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11076">#11076</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11032">#11032</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11031">#11031</a>) <span class="author">— 王梓先、shain</span></li>
+  <li class="empty">无</li>
 </ul>
 
 <h2>🔧 其他（chore / docs / test / ...）</h2>
 <ul>
-  <li><span class="merged-at">[12/10 16:48]</span>main 红：为演示副本替换缩略图预热的 CDN 域名 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11131">#11131</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11125">#11125</a>) <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/10 11:53]</span>main 红：修正建群人设页的排版消费锚点 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11111">#11111</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11109">#11109</a>) <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/10 03:36]</span>main 红：repo_script_tests 里 test_check_api_sdk_sync.sh 裸 python3 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11102">#11102</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11101">#11101</a>) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/10 23:07]</span>main 红：修复 Windows release-flip 测试夹具误用系统 curl 和 Python 占位程序 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11148">#11148</a> <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/10 20:54]</span>main 红：隔离 E2E 调用契约测试的 Windows 预检负载 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11147">#11147</a> (#11115) <span class="author">— 张拓</span></li>
 </ul>
 
 
 <hr class="ref-divider">
 
 <div class="foot">
-上一次发版时间：<span class="bump-time">12/09 13:14</span>（基线 commit：<code>PC baseline override 2026120902: Merge pull request #11048 from PetWebOrg/codex/app-theme-10991-10996-acceptance</code>）<br>
+上一次发版时间：<span class="bump-time">12/10 16:48</span>（基线 commit：<code>PC baseline override 2026121001: main 红：为演示副本替换缩略图预热的 CDN 域名 (#11131)</code>）<br>
 PR 归属版本由 <code>pubspec.yaml</code> 的 <code>version:</code> 行 git 历史判定 —— bump commit 的 committedAt 是分割线。<br>
 由 <code>tool/generate_release_preview.dart</code> 自动提取；重新跑脚本后刷新页面即拿最新。<br>
 issue 链接基于 PetWebOrg/flutter-suiyin 仓。

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- CURRENT_BUILD:2026121001 -->
-<!-- PREVIEW_GENERATED_AT:2026-12-10T15:10:32.986876Z -->
+<!-- PREVIEW_GENERATED_AT:2026-12-11T02:39:33.642950Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -83,7 +83,7 @@ a:hover { text-decoration: underline; }
 <label>查看历史预览：</label>
 <select id="version-switcher-select" onchange="var v=this.value; if(v) location.href = v; else location.href = './';" autocomplete="off">
 <!-- VERSION_SWITCHER_OPTIONS_START -->
-<option value="" selected>📦 2026121002 发版预览</option>
+<option value="" selected>📦 2026121101 发版预览</option>
 <option value="2026121001.html">🗂 2026121001</option>
 <option value="2026120902.html">🗂 2026120902</option>
 <option value="2026120901.html">🗂 2026120901</option>
@@ -328,10 +328,10 @@ a:hover { text-decoration: underline; }
 <!-- VERSION_SWITCHER_OPTIONS_END -->
 </select>
 </div>
-<h1>📦 2026121002 发版预览</h1>
+<h1>📦 2026121101 发版预览</h1>
 <div class="meta">
-当前版本：<code>2026121001</code>（发版时间：<span class="bump-time">12/10 16:48</span>），下一版（预览）：<code>2026121002</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-12-10T15:10:32.986876Z">2026-12-10 23:10:32</time> · 内容重新生成时更新，发布不会改写
+当前版本：<code>2026121001</code>（发版时间：<span class="bump-time">12/10 16:48</span>），下一版（预览）：<code>2026121101</code><br>
+生成时间：<time id="preview-generated-at" datetime="2026-12-11T02:39:33.642950Z">2026-12-11 10:39:33</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -359,19 +359,31 @@ a:hover { text-decoration: underline; }
 </script>
 
 <h2>📣 本版用户感知更新</h2>
-<div class="notice">本期暂无新的 PC 端用户感知更新。</div>
+<h3>✨ 体验优化</h3>
+<ul>
+  <li>PC 表情分类改用圆角底色标记选中，键盘切换时焦点更清楚；朋友圈发布窗拖入素材时的边框提示也更柔和 — 王争 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11138">#11138</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/9673">#9673</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/7762">#7762</a>) (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/9673">#9673</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/7762">#7762</a>)</li>
+</ul>
+<h3>🐞 问题修复</h3>
+<ul>
+  <li>在已使用群发选人功能的 PC 客户端，第一步选中的好友即使不在本人静态接待工作号里，第二步点「执行排除」也能正常得到结果，不再因此整批失败；发送权限仍按原有规则判断 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11106">#11106</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11081">#11081</a>) (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11081">#11081</a>)</li>
+</ul>
 
 <hr class="ref-divider">
 <h2 class="ref-heading">📋 本期所有 PR（含作者）— 对照找漏用</h2>
-<div class="ref-hint">12/10 16:48 上次发版后，合入 main 且通过展示筛选的 <strong>4</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
+<div class="ref-hint">12/10 16:48 上次发版后，合入 main 且通过展示筛选的 <strong>12</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
 <h2>🆕 新功能</h2>
 <ul>
+  
 </ul>
 
 <h2>🐞 问题修复</h2>
 <ul>
-  <li><span class="merged-at">[12/10 22:44]</span>修正 Android 正式构建环境与过期体积限制（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11146">#11146</a> (#11025) <span class="author">— shain</span></li>
-  <li><span class="merged-at">[12/10 19:51]</span>统一 App 配色与表情选项卡 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11145">#11145</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11132">#11132</a>) <span class="author">— 王争</span></li>
+  <li><span class="merged-at">[12/11 10:32]</span>接通移动端正式包外观与浅色回退 #9673 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11138">#11138</a> <span class="author">— 王争</span></li>
+  <li><span class="merged-at">[12/11 03:03]</span>安卓大字号下聊天气泡正文随系统缩放、会话行不再溢出 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/10417">#10417</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/8829">#8829</a>) <span class="author">— 张拓、shain</span></li>
+  <li><span class="merged-at">[12/11 02:25]</span>群发第二步按第一步选号范围复核已选好友（销售点「执行排除」不再整批失败） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11106">#11106</a> <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/10 22:44]</span>修正 Android 正式构建环境与过期体积限制（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11146">#11146</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11025">#11025</a>) <span class="author">— shain</span></li>
+  <li><span class="merged-at">[12/10 21:55]</span>隔离验证单卡快启与原录音归属 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11103">#11103</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11062">#11062</a>) <span class="author">— 王争</span></li>
+  <li><span class="merged-at">[12/10 19:51]</span>统一 App 配色与表情选项卡 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11145">#11145</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11127">#11127</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11128">#11128</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11129">#11129</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11130">#11130</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11139">#11139</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11132">#11132</a>) (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11132">#11132</a>) <span class="author">— 王争</span></li>
 </ul>
 
 <h2>✨ 体验优化</h2>
@@ -381,8 +393,12 @@ a:hover { text-decoration: underline; }
 
 <h2>🔧 其他（chore / docs / test / ...）</h2>
 <ul>
+  <li><span class="merged-at">[12/11 09:42]</span>test(e2e): 交付六项验收用例和两项客户端上报修正（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11165">#11165</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11118">#11118</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/8399">#8399</a>) <span class="author">— 王梓先、shain</span></li>
+  <li><span class="merged-at">[12/11 04:08]</span>main 红：修复 origin/main 前进导致静态收据失效 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11163">#11163</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/9222">#9222</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11162">#11162</a>) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/11 01:47]</span>main 红：修复 Windows Git Bash 下 API SDK 同步测试的路径与摘要错误（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11158">#11158</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11156">#11156</a>) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/11 01:17]</span>main 红：仅在 Windows shell 下设置 APK 打包的 Gradle 临时目录 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11154">#11154</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11151">#11151</a>) <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[12/10 23:07]</span>main 红：修复 Windows release-flip 测试夹具误用系统 curl 和 Python 占位程序 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11148">#11148</a> <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/10 20:54]</span>main 红：隔离 E2E 调用契约测试的 Windows 预检负载 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11147">#11147</a> (#11115) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/10 20:54]</span>main 红：隔离 E2E 调用契约测试的 Windows 预检负载 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11147">#11147</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11115">#11115</a>) <span class="author">— 张拓</span></li>
 </ul>
 
 

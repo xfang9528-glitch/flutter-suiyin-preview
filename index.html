@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- CURRENT_BUILD:2026121101 -->
-<!-- PREVIEW_GENERATED_AT:2026-12-13T09:01:44.425358Z -->
+<!-- PREVIEW_GENERATED_AT:2026-12-14T00:26:44.794550Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -83,7 +83,7 @@ a:hover { text-decoration: underline; }
 <label>查看历史预览：</label>
 <select id="version-switcher-select" onchange="var v=this.value; if(v) location.href = v; else location.href = './';" autocomplete="off">
 <!-- VERSION_SWITCHER_OPTIONS_START -->
-<option value="" selected>📦 2026121301 发版预览</option>
+<option value="" selected>📦 2026121401 发版预览</option>
 <option value="2026121101.html">🗂 2026121101</option>
 <option value="2026121001.html">🗂 2026121001</option>
 <option value="2026120902.html">🗂 2026120902</option>
@@ -329,10 +329,10 @@ a:hover { text-decoration: underline; }
 <!-- VERSION_SWITCHER_OPTIONS_END -->
 </select>
 </div>
-<h1>📦 2026121301 发版预览</h1>
+<h1>📦 2026121401 发版预览</h1>
 <div class="meta">
-当前版本：<code>2026121101</code>（发版时间：<span class="bump-time">12/11 17:05</span>），下一版（预览）：<code>2026121301</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-12-13T09:01:44.425358Z">2026-12-13 17:01:44</time> · 内容重新生成时更新，发布不会改写
+当前版本：<code>2026121101</code>（发版时间：<span class="bump-time">12/11 17:05</span>），下一版（预览）：<code>2026121401</code><br>
+生成时间：<time id="preview-generated-at" datetime="2026-12-14T00:26:44.794550Z">2026-12-14 08:26:44</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -362,6 +362,10 @@ a:hover { text-decoration: underline; }
 <h2>📣 本版用户感知更新</h2>
 <h3>🐞 问题修复</h3>
 <ul>
+  <li>PC 聊天标题改完备注后立即切到其他会话，保存成功后，原会话在会话列表和通讯录中也会显示新备注 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11282">#11282</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11278">#11278</a>)</li>
+  <li>PC「新的朋友」现在分别显示「申请时间」和通过后的「添加时间」，与实际申请、加好友时刻对应，避免混淆 — 梁晨 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11295">#11295</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10986">#10986</a>)</li>
+  <li>查看「重咨添加提醒」时，卡片左侧补齐通知头像，卡片与同类通知保持一致的对齐和间距 — 梁晨 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11295">#11295</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11073">#11073</a>)</li>
+  <li>接手同事转交的客户后，若通讯录暂时查不到该客户，会在原有重试中补查当前仍由本人接待的记录，减少反复提示「新分配客户同步失败」 — 陈宣宇 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11318">#11318</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11287">#11287</a>)</li>
   <li>朋友圈侧栏收起时，首次打开点赞、评论消息不再误显示为空；未读角标在定时更新或切回应用后能继续正常刷新 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11284">#11284</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11279">#11279</a>)</li>
   <li>打开嵌套转发的聊天记录时，内层图片的加载与预览已修复，切换图片时不会串到外层记录 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11202">#11202</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11012">#11012</a>)</li>
   <li>已有商品改价功能在提交成功后，即使订单详情页已关闭，也不会再误报「改价失败」让人重复重试；小窗口里的改价内容可滚动，「取消」「确定」保持可见 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11225">#11225</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11224">#11224</a>)</li>
@@ -369,20 +373,21 @@ a:hover { text-decoration: underline; }
 
 <hr class="ref-divider">
 <h2 class="ref-heading">📋 本期所有 PR（含作者）— 对照找漏用</h2>
-<div class="ref-hint">12/11 17:05 上次发版后，合入 main 且通过展示筛选的 <strong>11</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
+<div class="ref-hint">12/11 17:05 上次发版后，合入 main 的全部 <strong>17</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
 <h2>🆕 新功能</h2>
 <ul>
-  
-  
+
+
 </ul>
 
 <h2>🐞 问题修复</h2>
 <ul>
+  <li><span class="merged-at">[12/14 08:11]</span>修复备注保存中切会话导致原会话本地备注未更新 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11282">#11282</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11278">#11278</a>) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/14 00:42]</span>close #11287 分配通知缺行时在原重试内补查本人接待的客户 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11318">#11318</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11287">#11287</a>) <span class="author">— 陈宣宇</span></li>
   <li><span class="merged-at">[12/13 16:14]</span>同步改派后的接待人，防止点击通讯录旧行误接管（手机通讯录旧行显示真实接待人，点击不再抢回会话） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11274">#11274</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10814">#10814</a>) <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[12/13 13:21]</span>修复点赞评论列表与角标的分组读取时序 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11284">#11284</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11279">#11279</a>) <span class="author">— 张拓</span></li>
-  
   <li><span class="merged-at">[12/13 11:33]</span>修复嵌套合并转发中的图片加载与预览 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11202">#11202</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11012">#11012</a>) <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/13 11:01]</span>PC 输入框草稿恢复到末尾不再误报光标跳变 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11277">#11277</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11276">#11276</a>) (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11276">#11276</a>) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/13 11:01]</span>PC 输入框草稿恢复到末尾不再误报光标跳变 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11277">#11277</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11276">#11276</a>) <span class="author">— 张拓</span></li>
 </ul>
 
 <h2>✨ 体验优化</h2>
@@ -392,13 +397,14 @@ a:hover { text-decoration: underline; }
 
 <h2>🔧 其他（chore / docs / test / ...）</h2>
 <ul>
-  <li><span class="merged-at">[12/13 06:30]</span>main 红：Revert #11051 chore(flutter): upgrade to 3.50.2 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11271">#11271</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11051">#11051</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11221">#11221</a>) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/14 02:58]</span>PC 新好友申请与添加时间区分、重咨通知头像及卡片对齐 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11295">#11295</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10986">#10986</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11073">#11073</a>) <span class="author">— 梁晨</span></li>
+  <li><span class="merged-at">[12/13 06:30]</span>main 红：Revert #11051 chore(flutter): upgrade to 3.50.2 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11271">#11271</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11042">#11042</a>) <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[12/12 15:01]</span>main 红：移动端资料编辑页保存备注时请求未发出 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11226">#11226</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11042">#11042</a>) <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[12/12 09:43]</span>main 红：详情页销毁后改价仍返回成功，PC 弹窗内容可滚动 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11225">#11225</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11224">#11224</a>) <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/12 02:56]</span>main 红：修复 Flutter 3.50.2 升级后的 demo 导入隔离检查 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11221">#11221</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11051">#11051</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11220">#11220</a>) <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/11 20:03]</span>chore(flutter): upgrade to 3.50.2 and fix Windows multi-engine crashes <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11051">#11051</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11042">#11042</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11050">#11050</a>) (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11042">#11042</a>) <span class="author">— 王争、kite365</span></li>
+  <li><span class="merged-at">[12/12 02:56]</span>main 红：修复 Flutter 3.50.2 升级后的 demo 导入隔离检查 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11221">#11221</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11220">#11220</a>) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/11 20:03]</span>chore(flutter): upgrade to 3.50.2 and fix Windows multi-engine crashes <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11051">#11051</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11042">#11042</a>) <span class="author">— 王争、kite365</span></li>
   <li><span class="merged-at">[12/11 19:17]</span>main 红：隔离 Windows wrapper 测试的 PowerShell 模块缓存 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11219">#11219</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11216">#11216</a>) <span class="author">— 张拓</span></li>
-  <li><span class="merged-at">[12/11 17:12]</span>main 红：修复 Android 打包环境测试在 Windows 上误启 WSL Bash <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11213">#11213</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11209">#11209</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10817">#10817</a>) <span class="author">— 张拓</span></li>
+  <li><span class="merged-at">[12/11 17:12]</span>main 红：修复 Android 打包环境测试在 Windows 上误启 WSL Bash <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11213">#11213</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11209">#11209</a>) <span class="author">— 张拓</span></li>
 </ul>
 
 

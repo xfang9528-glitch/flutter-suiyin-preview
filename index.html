@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- CURRENT_BUILD:2026121501 -->
-<!-- PREVIEW_GENERATED_AT:2026-12-18T15:09:31.611150Z -->
+<!-- PREVIEW_GENERATED_AT:2026-12-19T02:32:36.538138Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -83,7 +83,7 @@ a:hover { text-decoration: underline; }
 <label>查看历史预览：</label>
 <select id="version-switcher-select" onchange="var v=this.value; if(v) location.href = v; else location.href = './';" autocomplete="off">
 <!-- VERSION_SWITCHER_OPTIONS_START -->
-<option value="" selected>📦 2026121801 发版预览</option>
+<option value="" selected>📦 2026121901 发版预览</option>
 <option value="2026121501.html">🗂 2026121501</option>
 <option value="2026121101.html">🗂 2026121101</option>
 <option value="2026121001.html">🗂 2026121001</option>
@@ -330,10 +330,10 @@ a:hover { text-decoration: underline; }
 <!-- VERSION_SWITCHER_OPTIONS_END -->
 </select>
 </div>
-<h1>📦 2026121801 发版预览</h1>
+<h1>📦 2026121901 发版预览</h1>
 <div class="meta">
-当前版本：<code>2026121501</code>（发版时间：<span class="bump-time">12/15 17:11</span>），下一版（预览）：<code>2026121801</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-12-18T15:09:31.611150Z">2026-12-18 23:09:31</time> · 内容重新生成时更新，发布不会改写
+当前版本：<code>2026121501</code>（发版时间：<span class="bump-time">12/15 17:11</span>），下一版（预览）：<code>2026121901</code><br>
+生成时间：<time id="preview-generated-at" datetime="2026-12-19T02:32:36.538138Z">2026-12-19 10:32:36</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -361,11 +361,16 @@ a:hover { text-decoration: underline; }
 </script>
 
 <h2>📣 本版用户感知更新</h2>
-<div class="notice">本期暂无新的 PC 端用户感知更新。</div>
+<h3>🐞 问题修复</h3>
+<ul>
+  <li>电脑端聊天和通讯录改为复用手机端页面，原 PC 专属会话、搜索、独立窗口和群侧栏入口已移除。 — 王梓先 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11726">#11726</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11692">#11692</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11709">#11709</a>)</li>
+  <li>修复 Windows 多窗口并发绘制时可能闪退的问题。 — 王争 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11717">#11717</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11042">#11042</a>)</li>
+  <li>会话超过 500 条时，列表同步不再因翻页遗漏而误删仍在接待的会话。 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11646">#11646</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11222">#11222</a>)</li>
+</ul>
 
 <hr class="ref-divider">
 <h2 class="ref-heading">📋 本期所有 PR（含作者）— 对照找漏用</h2>
-<div class="ref-hint">12/15 17:11 上次发版后，合入 main 且通过展示筛选的 <strong>18</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
+<div class="ref-hint">12/15 17:11 上次发版后，合入 main 且通过展示筛选的 <strong>20</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
 <h2>🆕 新功能</h2>
 <ul>
   <li><span class="merged-at">[12/18 10:59]</span>恢复独立发送开关与 Flutter 3.50.2 多引擎修复（聊天键盘默认换行，点发送可发出完整多行消息） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11717">#11717</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11716">#11716</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11107">#11107</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11042">#11042</a>) <span class="author">— 王争</span></li>
@@ -384,7 +389,7 @@ a:hover { text-decoration: underline; }
   
   <li><span class="merged-at">[12/17 10:36]</span>归并八项客户标签移动主题（APP 用户在浅色和深色下都能看清客户标签和可用操作） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11670">#11670</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11401">#11401</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11511">#11511</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11512">#11512</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11513">#11513</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11514">#11514</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11515">#11515</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11516">#11516</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11517">#11517</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11661">#11661</a>) <span class="author">— 王争</span></li>
   
-  
+  <li><span class="merged-at">[12/17 09:20]</span>guard &gt;500-row fallback deletion, stop assigned_not_visible full resync, log deletedCount, and unify scopeToSelf <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11646">#11646</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11222">#11222</a>) (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11222">#11222</a>) <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[12/17 09:19]</span>stop killing crashpad_handler on crash and verify crashpad payload <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11645">#11645</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10981">#10981</a>) (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/10981">#10981</a>) <span class="author">— 张拓</span></li>
   
   
@@ -394,6 +399,8 @@ a:hover { text-decoration: underline; }
 
 <h2>✨ 体验优化</h2>
 <ul>
+  <li><span class="merged-at">[12/19 02:17]</span>清理退役 PC 刷新并保留手机分页和共享测试（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11750">#11750</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11740">#11740</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11741">#11741</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11734">#11734</a>) <span class="author">— shain、王梓先</span></li>
+  
   <li><span class="merged-at">[12/18 20:41]</span>移除聊天与通讯录 PC 专属代码及测试（#11692 #11709） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11726">#11726</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11692">#11692</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11693">#11693</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11694">#11694</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11695">#11695</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11709">#11709</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11710">#11710</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11711">#11711</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11716">#11716</a>) <span class="author">— shain、王梓先</span></li>
   
   
@@ -404,6 +411,7 @@ a:hover { text-decoration: underline; }
 
 <h2>🔧 其他（chore / docs / test / ...）</h2>
 <ul>
+  
   <li><span class="merged-at">[12/18 15:03]</span>main 红：录音定位交接测试避开 build 阶段同步 invalidate <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11728">#11728</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11717">#11717</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11727">#11727</a>) <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[12/18 13:46]</span>main 红：修复移动端 AI 回复测试替身的生命周期 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11725">#11725</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11717">#11717</a>) <span class="author">— 张拓</span></li>
   <li><span class="merged-at">[12/17 15:07]</span>main 红：同步 8829 图片预览的字体审计锚点 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11691">#11691</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11670">#11670</a>) <span class="author">— 张拓</span></li>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- CURRENT_BUILD:2026121501 -->
-<!-- PREVIEW_GENERATED_AT:2026-12-21T15:09:36.644861Z -->
+<!-- PREVIEW_GENERATED_AT:2026-12-22T02:39:17.789376Z -->
 <title>下一版发版预览 · flutter-suiyin</title>
 <style>
 :root {
@@ -83,7 +83,7 @@ a:hover { text-decoration: underline; }
 <label>查看历史预览：</label>
 <select id="version-switcher-select" onchange="var v=this.value; if(v) location.href = v; else location.href = './';" autocomplete="off">
 <!-- VERSION_SWITCHER_OPTIONS_START -->
-<option value="" selected>📦 2026122101 发版预览</option>
+<option value="" selected>📦 2026122201 发版预览</option>
 <option value="2026121501.html">🗂 2026121501</option>
 <option value="2026121101.html">🗂 2026121101</option>
 <option value="2026121001.html">🗂 2026121001</option>
@@ -330,10 +330,10 @@ a:hover { text-decoration: underline; }
 <!-- VERSION_SWITCHER_OPTIONS_END -->
 </select>
 </div>
-<h1>📦 2026122101 发版预览</h1>
+<h1>📦 2026122201 发版预览</h1>
 <div class="meta">
-当前版本：<code>2026121501</code>（发版时间：<span class="bump-time">12/15 17:11</span>），下一版（预览）：<code>2026122101</code><br>
-生成时间：<time id="preview-generated-at" datetime="2026-12-21T15:09:36.644861Z">2026-12-21 23:09:36</time> · 内容重新生成时更新，发布不会改写
+当前版本：<code>2026121501</code>（发版时间：<span class="bump-time">12/15 17:11</span>），下一版（预览）：<code>2026122201</code><br>
+生成时间：<time id="preview-generated-at" datetime="2026-12-22T02:39:17.789376Z">2026-12-22 10:39:17</time> · 内容重新生成时更新，发布不会改写
 </div>
 <script id="version-switcher-state">
 (function () {
@@ -363,6 +363,7 @@ a:hover { text-decoration: underline; }
 <h2>📣 本版用户感知更新</h2>
 <h3>🐞 问题修复</h3>
 <ul>
+  <li>收到带引用的语音消息时，现在会显示对应的引用内容，方便对照原消息。 — 王梓先 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11856">#11856</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11011">#11011</a>)</li>
   <li>电脑端聊天和通讯录改为复用手机端页面，原 PC 专属会话、搜索、独立窗口和群侧栏入口已移除。 — 王梓先 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11726">#11726</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11692">#11692</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11709">#11709</a>)</li>
   <li>修复 Windows 多窗口并发绘制时可能闪退的问题。 — 王争 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11717">#11717</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11042">#11042</a>)</li>
   <li>会话超过 500 条时，列表同步不再因翻页遗漏而误删仍在接待的会话。 — 张拓 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11646">#11646</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11222">#11222</a>)</li>
@@ -370,7 +371,7 @@ a:hover { text-decoration: underline; }
 
 <hr class="ref-divider">
 <h2 class="ref-heading">📋 本期所有 PR（含作者）— 对照找漏用</h2>
-<div class="ref-hint">12/15 17:11 上次发版后，合入 main 且通过展示筛选的 <strong>26</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
+<div class="ref-hint">12/15 17:11 上次发版后，合入 main 且通过展示筛选的 <strong>27</strong> 个 PR，由近到远排序。上半区由这里挑选改写。</div>
 <h2>🆕 新功能</h2>
 <ul>
   
@@ -382,6 +383,7 @@ a:hover { text-decoration: underline; }
 
 <h2>🐞 问题修复</h2>
 <ul>
+  <li><span class="merged-at">[12/22 01:53]</span>汇总语音引用、iOS回前台补收、移动切企隔离与AI分析点击（APP语音引用不丢、iOS回前台及时收消息、同账号切企不隐藏目标） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11856">#11856</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11011">#11011</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11640">#11640</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11263">#11263</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11143">#11143</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11238">#11238</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/8437">#8437</a>) <span class="author">— shain</span></li>
   <li><span class="merged-at">[12/21 14:22]</span>归并我的首页与设置十项移动主题（用户在明暗主题下能看清说明并区分确认和取消操作） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11776">#11776</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11373">#11373</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11384">#11384</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11425">#11425</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11436">#11436</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11446">#11446</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11450">#11450</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11545">#11545</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11576">#11576</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11577">#11577</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11578">#11578</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11774">#11774</a>) <span class="author">— 王争</span></li>
   <li><span class="merged-at">[12/21 12:55]</span>统一手机引用长按定位，移除媒体旁的常驻按钮 <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11763">#11763</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11762">#11762</a>) <span class="author">— 王争</span></li>
   <li><span class="merged-at">[12/21 10:59]</span>修复受保护的 Dart 包装器与 Flutter fork SDK 解析（无） <a href="https://github.com/PetWebOrg/flutter-suiyin/pull/11778">#11778</a> (<a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11775">#11775</a>, <a href="https://github.com/PetWebOrg/flutter-suiyin/issues/11777">#11777</a>) <span class="author">— 王争</span></li>
